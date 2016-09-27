@@ -1,6 +1,6 @@
 Welcome to the flic-lifx wiki!
 
-* [Troubleshooting]()
+* [Troubleshooting](https://github.com/jennafin/flic-lifx/wiki/Troubleshooting)
 
 
 
