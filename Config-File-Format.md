@@ -9,7 +9,7 @@ Config files can have three types of sections:
 Each section should have its title prefixed with BUTTON, ACTION, or STATE so I can determine what you're defining. To get your button addresses (needed for defining buttons), run the client in config mode with `./start.sh -c`. Running in config mode will also print out light data from your account such as scene IDs, light info, group info, etc. 
 
 ## Actions
-An action should at a minimum have a type. Certain types require more information. See action types below:
+An action defines a *type* of action that is applied to a *group* of lights. An action should at a minimum have a type. Certain types require more information. See action types below:
 
 **Set state**        
 * Must have a selector
