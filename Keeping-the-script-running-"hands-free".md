@@ -29,6 +29,6 @@ Open up the crontab file
 
 Select an editor to edit the file in and scroll right down to the end and write this line:
 
-    30 * * * * DISPLAY=:0 /home/pi/Documents/flic-lifx/watcher.sh
+    */30 * * * * DISPLAY=:0 /home/pi/Documents/flic-lifx/watcher.sh
 
 Note the path in this line should go to the flic-lifx repo. I have mine in my Documents folder, you should edit this path accordingly. This will check that the server and client is running every thirty minutes and if it isn't, start it up again.
